@@ -1,0 +1,48 @@
+[
+	{
+		"ingredientPattern": "GDE,CBC,CFC",
+		"recipeGroup": 1,
+		"ingredients": {
+			"B": { "type": "item", "code": "game:armor-body-plate-steel"
+			},
+			"C": { "type": "item", "code": "game:metalplate-blackbronze", "quantity": 2
+			},
+			"D": { "type": "item", "code": "el-ghal-schematic-orc", "returnedStack": { "type": "item", "code": "el-ghal-schematic-orc" }
+			},
+			"E": { "type": "item", "code": "game:ingot-lead", "quantity": 4
+			},
+			"G": { "type": "item", "code": "game:hammer-*", "isTool": true, "toolDurabilityCost": 100
+			},
+			"F": { "type": "item", "code": "game:leather-normal-plain", "quantity": 12
+			}
+		},
+		"width": 3,
+		"height": 3,
+		"name": "orc steel plate body",
+		"output": { "type": "item", "code": "el-ghal-body-steel-orcghal-heavy-none"
+		}
+	},
+	{
+		"ingredientPattern": "GDE,CBC,CFC",
+		"recipeGroup": 1,
+		"ingredients": {
+			"B": { "type": "item", "code": "game:armor-body-plate-iron"
+			},
+			"C": { "type": "item", "code": "game:metalplate-blackbronze", "quantity": 2
+			},
+			"D": { "type": "item", "code": "el-ghal-schematic-orc", "returnedStack": { "type": "item", "code": "el-ghal-schematic-orc" }
+			},
+			"E": { "type": "item", "code": "game:ingot-lead", "quantity": 4
+			},
+			"G": { "type": "item", "code": "game:hammer-*", "isTool": true, "toolDurabilityCost": 100
+			},
+			"F": { "type": "item", "code": "game:leather-normal-plain", "quantity": 12
+			}
+		},
+		"width": 3,
+		"height": 3,
+		"name": "orc iron plate body",
+		"output": { "type": "item", "code": "el-ghal-body-iron-orcghal-heavy-none"
+		}
+	}
+]

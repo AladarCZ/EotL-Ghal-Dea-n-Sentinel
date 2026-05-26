@@ -1,0 +1,36 @@
+[
+    {
+        "ingredientPattern": "A",
+        "recipeGroup": 1,
+        "ingredients": {
+            "A": { "type": "item", "code": "el-ghal-schematic-*",
+                        "name": "race", "allowedVariants": [
+                    "orc"
+                ]
+            }
+        },
+        "width": 1,
+        "height": 1,
+        "copyAttributesFrom": "A",
+        "name": "Roll Scroll",
+        "output": { "type": "item", "code": "el-ghal-rolled-schematic-{race}"
+        }
+    },
+    {
+        "ingredientPattern": "A",
+        "recipeGroup": 1,
+        "ingredients": {
+            "A": { "type": "item", "code": "el-ghal-rolled-schematic-*",
+                        "name": "race", "allowedVariants": [
+                    "orc"
+                ]
+            }
+        },
+        "width": 1,
+        "height": 1,
+        "copyAttributesFrom": "A",
+        "name": "Roll Scroll",
+        "output": { "type": "item", "code": "el-ghal-schematic-{race}"
+        }
+    }
+]

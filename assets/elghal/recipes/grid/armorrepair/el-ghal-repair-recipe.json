@@ -1,0 +1,92 @@
+[
+    {
+        "ingredientPattern": "BL,P_",
+        "recipeGroup": 2,
+        "ingredients": {
+            "B": { "type": "item", "code": "el-ghal-legs-*-orcghal-heavy-none" , 
+                    "name": "metal", 
+                    "allowedVariants": [
+                    "steel",
+                    "iron"
+                ],
+            },
+            "P": { "type": "item", "code": "game:metalplate-*", 
+                    "name": "metal", 
+                    "allowedVariants": [
+                    "steel",
+                    "iron"
+                ]
+            },
+            "L": { "type": "item", "code": "game:leather-normal-plain"
+            }
+        },
+        "width": 2,
+        "height": 2,
+        "shapeless": true,
+        "copyAttributesFrom": "B",
+        "averageDurability": false,
+        "name": "heavy helmet repair",
+        "output": { "type": "item", "code": "el-ghal-legs-{metal}-orcghal-heavy-none"
+        }
+    },
+    {
+        "ingredientPattern": "BL,P_",
+        "recipeGroup": 2,
+        "ingredients": {
+            "B": { "type": "item", "code": "el-ghal-body-*-orcghal-heavy-none" , 
+                    "name": "metal", 
+                    "allowedVariants": [
+                    "steel",
+                    "iron"
+                ],
+            },
+            "P": { "type": "item", "code": "game:metalplate-*", 
+                    "name": "metal", 
+                    "allowedVariants": [
+                    "steel",
+                    "iron"
+                ]
+            },
+            "L": { "type": "item", "code": "game:leather-normal-plain"
+            }
+        },
+        "width": 2,
+        "height": 2,
+        "shapeless": true,
+        "copyAttributesFrom": "B",
+        "averageDurability": false,
+        "name": "heavy helmet repair",
+        "output": { "type": "item", "code": "el-ghal-body-{metal}-orcghal-heavy-none"
+        }
+    },
+    {
+        "ingredientPattern": "BL,P_",
+        "recipeGroup": 2,
+        "ingredients": {
+            "B": { "type": "item", "code": "el-ghal-head-*-orcghal-heavy-none" , 
+                    "name": "metal", 
+                    "allowedVariants": [
+                    "steel",
+                    "iron"
+                ],
+            },
+            "P": { "type": "item", "code": "game:metalplate-*", 
+                    "name": "metal", 
+                    "allowedVariants": [
+                    "steel",
+                    "iron"
+                ]
+            },
+            "L": { "type": "item", "code": "game:leather-normal-plain"
+            }
+        },
+        "width": 2,
+        "height": 2,
+        "shapeless": true,
+        "copyAttributesFrom": "B",
+        "averageDurability": false,
+        "name": "heavy helmet repair",
+        "output": { "type": "item", "code": "el-ghal-head-{metal}-orcghal-heavy-none"
+        }
+    }
+]

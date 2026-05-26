@@ -1,0 +1,21 @@
+{
+	"game:tabname-echoesofthelensghal": "EoTL: Ghal'Dea'n Sentinel",
+		"elghal:item-el-ghal-body-iron-orcghal-heavy-none": "Iron Cover of the Ghal",
+		"elghal:item-el-ghal-body-steel-orcghal-heavy-none": "Steel Cover of the Ghal",
+		"elghal:item-el-ghal-body-meteoricsteel-orcghal-heavy-none": "Meteoric Steel Cover of the Ghal",
+
+
+		"elghal:item-el-ghal-head-iron-orcghal-heavy-none": "Iron Helmet of the Ghal",
+		"elghal:item-el-ghal-head-steel-orcghal-heavy-none": "Steel Helmet of the Ghal",
+		"elghal:item-el-ghal-head-meteoricsteel-orcghal-heavy-none": "Meteoric Steel Helmet of the Ghal",
+
+
+		"elghal:item-el-ghal-legs-iron-orcghal-heavy-none": "Iron Trunks of the Ghal",
+		"elghal:item-el-ghal-legs-steel-orcghal-heavy-none": "Steel Trunks of the Ghal ",
+		"elghal:item-el-ghal-legs-meteoricsteel-orcghal-heavy-none": "Meteoric Steel Trunks of the Ghal",
+
+
+		"elghal:item-el-ghal-rolled-schematic-orc": "Ghal Sentinel (Rolled Schematic)",
+		"elghal:item-el-ghal-schematic-orc": "Ghal Sentinel (Schematic)"
+
+}

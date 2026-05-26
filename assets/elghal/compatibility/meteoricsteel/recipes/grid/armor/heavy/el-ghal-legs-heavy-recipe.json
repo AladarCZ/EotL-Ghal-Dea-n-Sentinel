@@ -1,0 +1,18 @@
+[
+	{
+		"ingredientPattern": "CBC,FDF,EGE",
+		"recipeGroup": 1,
+		"ingredients": {
+			"B": { "type": "item", "code": "game:armor-legs-plate-meteoricsteel" },
+			"C": { "type": "item", "code": "game:metalplate-blackbronze", "quantity": 2 },
+			"D": { "type": "item", "code": "el-ghal-schematic-orc", "returnedStack": { "type": "item", "code": "el-ghal-schematic-orc" } },
+			"E": { "type": "item", "code": "game:ingot-lead", "quantity": 4 },
+			"G": { "type": "item", "code": "game:hammer-*", "isTool": true, "toolDurabilityCost": 100 },
+			"F": { "type": "item", "code": "game:leather-sturdy-plain", "quantity": 6 }
+		},
+		"width": 3,
+		"height": 3,
+		"name": "orc meteoricsteel plate legs",
+		"output": { "type": "item", "code": "el-ghal-legs-meteoricsteel-orcghal-heavy-none" }
+	}
+]

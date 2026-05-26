@@ -1,0 +1,26 @@
+[
+  {
+    "file": "elghal:itemtypes/wearable/ghal/el-ghal-body",
+    "op": "addmerge",
+    "path": "/allowedVariants",
+    "value": [
+		"*-meteoricsteel*heavy*none*"
+    ]
+  },
+  {
+    "file": "elghal:itemtypes/wearable/ghal/el-ghal-head",
+    "op": "addmerge",
+    "path": "/allowedVariants",
+    "value": [
+		"*-meteoricsteel*heavy*none*"
+    ]
+  },
+  {
+    "file": "elghal:itemtypes/wearable/ghal/el-ghal-legs",
+    "op": "addmerge",
+    "path": "/allowedVariants",
+    "value": [
+		"*-meteoricsteel*heavy*none*"
+    ]
+  }
+]

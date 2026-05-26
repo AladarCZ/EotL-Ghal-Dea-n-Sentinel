@@ -1,0 +1,122 @@
+{
+    "code": "el-ghal-body",
+    "heldTpIdleAnimation": "holdunderarm",
+    "variantgroups": [
+        { "code": "metalbody", "states": ["iron", "steel", "meteoricsteel"] },
+        { "code": "racebody", "states": ["orcghal"] },
+        { "code": "type", "states": ["heavy"] },
+        { "code": "textile", "states": ["none"] }
+    ],
+    "skipVariants": [		
+    ],
+    "allowedVariants": [
+        "*"
+    ],
+	"behaviors": [
+		{ "name": "Wearable" }
+	],
+    "shapeByType": {
+        "*": { "base": "entity/armor/ghal/{racebody}_{type}body" }
+    },
+    "texturesByType": {
+        "*": {
+            "seraph": { "base": "game:block/transparent" },
+            "ghalbody": { "base": "armor/entity/{type}/{metalbody}/{racebody}" },
+            "textile": { "base": "block/textiles/textile{textile}" }
+        }
+    },
+    "storageFlags": 128,
+    "maxstacksize": 1,
+    "attributes": {
+        "handbook": { 
+            "groupBy":["*{racebody}-{type}*"]
+        },
+        "visibleDamageEffect": true,
+        "wearableAttachment": true,
+        "clothescategoryByType": {
+            "*": "armorbody"
+        },
+        "footStepSoundByType": {
+            "*heavy*": "game:wearable/plate*",
+        },
+        "defaultProtLoss": {
+            "perTierRelativeProtectionLoss": [0.03, 0.15],
+            "perTierFlatDamageReductionLoss": [0.1, 0.2]
+        },
+        "protectionModifiersByType": {
+            "*-meteoricsteel*orc*heavy*": {
+                "relativeProtection": 0.975,
+                "flatDamageReduction": 4.5,
+                "highDamageTierResistant": true,
+                "protectionTier": 5
+            },
+
+
+            "*-steel*orc*heavy*": {
+                "relativeProtection": 0.97,
+                "flatDamageReduction": 3,
+                "highDamageTierResistant": true,
+                "protectionTier": 4
+            },
+
+
+            "*-iron*orc*heavy*": {
+                "relativeProtection": 0.96,
+                "flatDamageReduction": 2.5,
+                "highDamageTierResistant": true,
+                "protectionTier": 3
+            }
+        },
+        "statModifiersByType": {
+            "*orc*heavy*": {
+                "rangedWeaponsAcc": -0.12,
+                "rangedWeaponsSpeed": -0.22,
+                "walkSpeed": -0.12,
+                "healingeffectivness": -0.18,
+                "hungerrate": 0.22
+            }
+        }
+    },
+    "creativeinventory": { "general": ["*"], "items": ["*"], "echoesofthelensghal": ["*"] },
+    "renderAlphaTest": 0.25,
+    "durabilityByType": {
+        "*-meteoricsteel*orc*heavy*": 8500,
+
+        "*-steel*orc*heavy*": 7000,
+
+        "*-iron*orc*heavy*": 3600
+    },
+    "fpHandTransformByType": {
+        "*": {
+            "translation": { "x": 0.4, "y": -1.2, "z": -0.5 },
+            "rotation": { "x": 163, "y": -111, "z": -180 },
+            "origin": { "x": 0.5, "y": 1.6, "z": 0.5 },
+            "scale": 2.15
+        }
+    },
+    "tpHandTransformByType": {
+        "*": {
+            "translation": { "x": -1, "y": -1.9, "z": -0.5 },
+            "rotation": { "x": 97, "y": -168, "z": 94 },
+            "origin": { "x": 0.5, "y": 1.5, "z": 0.5 },
+            "scale": 0.67
+        }
+    },
+    "guiTransformByType": {
+        "*": {
+            "translation": { "x": 3, "y": 0, "z": 0 },
+            "rotation": { "x": -26, "y": -46, "z": -180 },
+            "origin": { "x": 0.5, "y": 1.11, "z": 0.5 },
+            "scale": 1.37
+        }
+    },
+    "groundTransformByType": {
+        "*": {
+            "translation": { "x": 0, "y": 0, "z": 0 },
+            "rotation": { "x": 0, "y": 0, "z": 90 },
+            "origin": { "x": 0.34, "y": 1.12, "z": 0.5 },
+            "scale": 3.1
+        }
+    }
+
+}

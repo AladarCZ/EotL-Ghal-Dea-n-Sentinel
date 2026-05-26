@@ -1,0 +1,11 @@
+[
+	{
+	"file": "koboldrdx:config/model-replacements-byshape.json",
+	"op": "addmerge",
+	"path": "/koboldrdx:kobold",
+	"dependsOn": [{ "modid": "elghal" }],
+	"value": {
+		"elghal:entity/armor/ghal/orcghal_heavylegs": "elghal:entity/armor/ghal/kobold/orcghal_heavylegs"
+		}
+	}
+]
